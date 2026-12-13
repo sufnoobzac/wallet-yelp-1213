@@ -126,6 +126,7 @@ Baseline in the first `main.ts` statement: D4a. One change at a time against the
 | HC5 | A fake kit name would help C4. | "sourdough kit" to "Starter and Co. kit". | C2 worse. The name is a speed bump and sounds invented. The prices already specify the buy. | revert |
 | HC6 | More Yelp phrasing would help C1. | Add "Would not recommend this baker." | C1 already holds. The tag explains, spends the ending, and turns a bit mean. | revert |
 | HC7 | "$7.00" would look more like a receipt. | "$7" to "$7.00". | No gain on C2 or C4. Fussier, longer. Tie-break would prefer the shorter byte count anyway. | revert |
+| HC8 | The punch lands sooner if the verdict leads and the six-minute loaf pays it off. | Replace the statement with: One star. The fastest bake I have funded was a $28 sourdough kit and six minutes later a $7 loaf. | C1 tie. C2 loses. The kept line holds "fastest bake" until the last beat, so the caption is the surprise. Leading with it turns the loaf into proof you already expect, and the laugh gets smaller. "I paid" also stays the clearer walk through the charges (C3). | revert |
 
 Unslop check on the kept line, measured against the rules rather than a second judge: no leftover hedge, no metaphor standing in for a noun, no hyphen used as a dash, straight punctuation, one idea. "Fastest bake" stays because it is the mechanism of the joke, not a decoration.
 
